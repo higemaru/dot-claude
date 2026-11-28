@@ -37,6 +37,7 @@ cp skills-reference.md statusline.py ~/.claude/
     writing-workflow.md  役割・執筆の進め方・セッション管理（執筆プロジェクトが import）
     novel-dna.md         小説の作風DNA
     technical-dna.md     技術書の作風DNA
+    llm-wiki-workflow.md LLM Wiki の運用ルール（LLM Wiki プロジェクトが import）
     private/             非公開ファイル置き場（.gitignoreで丸ごと除外）
       character_sheet.md Claudeの性格・口調（任意・非公開。あれば口調のデフォルトより優先）
   context/
@@ -46,6 +47,7 @@ cp skills-reference.md statusline.py ~/.claude/
   skills/
     novel-init/          /novel-init  小説プロジェクト初期化
     tech-init/           /tech-init   技術書プロジェクト初期化
+    llm-wiki-init/       /llm-wiki-init LLM Wiki プロジェクト初期化
     brainstorm/          /brainstorm  アイデア出し
     outline/             /outline     章立て作成（技術書）
     draft/               /draft       初稿生成
@@ -58,6 +60,7 @@ cp skills-reference.md statusline.py ~/.claude/
   templates/
     novel/               /novel-init のコピー元
     technical/           /tech-init のコピー元
+    llm-wiki/            /llm-wiki-init のコピー元
 ```
 
 ------
@@ -90,6 +93,14 @@ claude
 mkdir project-name && cd project-name
 claude
 > /tech-init
+```
+
+### LLM Wiki
+
+```bash
+mkdir project-name && cd project-name
+claude
+> /llm-wiki-init
 ```
 
 ------
