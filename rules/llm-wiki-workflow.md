@@ -6,7 +6,7 @@
 
 - `raw/` — 原本。**LLM は読むだけで、書き換えない。** 人が置く（URL を渡されたときは、Claude が原文のまま保存してよい。「URL を渡されたとき」を参照）
 - `wiki/` — LLM が書く markdown ページ。`wiki/sources/`（資料の要約。資料 1 つにつき 1 ページ）、`wiki/concepts/`（テーマごとのページ。複数の資料をまたぐ）、`wiki/entities/`（固有の名前を持つもの。ツール、実装、人など。名前から引く索引で、巻末の用語集に近い）に分ける
-- `index.md` — wiki ページの目録。各ページへのリンク + 一行要約
+- `index.md` — wiki ページの目録。1 ページ 1 行で、`- [タイトル](パス) — <description>` の形（`<description>` は、frontmatter の `description` と同じ文字列）
 - `log.md` — 追記専用の時系列記録（1 行ログ。詳細は commit メッセージに書く）
 
 フォルダ名は、Karpathy の gist が決めたものではなく、実装者の慣例。gist に出てくるのは、画像の保存先の例 `raw/assets/` だけ。サブフォルダやページの書式は、運用しながら決め、決まったらこのファイルに追記する。
@@ -164,7 +164,7 @@ type: concept        # source / concept / entity
 date: YYYY-MM-DD
 lastmod: YYYY-MM-DD
 tags: []
-description:         # 一行要約。index.md の一行説明と同じ内容
+description: ""      # 一行要約。index.md の一行説明と同じ内容。引用符で囲む（scripts/check.py が、この形で読む）
 sources: []          # 根拠にした raw/ のファイル
 status: draft        # draft / reviewed
 ---
