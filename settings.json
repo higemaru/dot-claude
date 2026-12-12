@@ -114,6 +114,7 @@
       ]
     },
     "credentials": {
+      "preset": "standard",
       "files": [
         {
           "path": "~/.ssh",
