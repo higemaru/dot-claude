@@ -101,6 +101,7 @@
     "command": "python3 ~/.claude/statusline.py"
   },
   "language": "Japanese",
+  "syncClaudeAiSkills": false,
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
